@@ -13,7 +13,10 @@ The objects I have tested are the basic Unity 2D objects, square, circle, triang
 **Evaluation Proposal:** Measure FPS and CPU usage when simulating different types of colliders in multiple quantities using Unity’s 2D physics engine.
 
 **Relevance:**
+Finding out what the most efficient colliders are is important because Unity and by extension it's physics system has been used to develop some of the best 2D games of the past decade such as Hollow Knight, Cuphead, Ori and the Blind Forest, etc. Outside of games collision detection is used in animations, fluid & disaster simulations, VFX, surgical simulations , etc (Fazioli et al., 2016).
 
 **References:**
+1. Fazioli, F., Ficuciello, F., Fontanelli, G. A., Siciliano, B., & Villani, L. (2016). Implementation of a soft-rigid collision detection algorithm in an open-source engine for surgical realistic simulation. 2016 IEEE International Conference on Robotics and Biomimetics (ROBIO), 2204–2208. [https://doi.org/10.1109/ROBIO.2016.7866657](https://doi.org/10.1109/ROBIO.2016.7866657)
+
 
 ## Data Analysis
